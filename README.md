@@ -39,9 +39,9 @@ _Last table update: 29 Nov 2026, 13:09 IST._
 ## ✍️ Fresh from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [From the Pitch to Your Pocket: How One Ball Reaches Your Cricbuzz Screen](https://krishnendubhowmick.medium.com/from-the-pitch-to-your-pocket-how-one-ball-reaches-your-cricbuzz-screen-be346a1a69e3?source=rss-1dad22fc18ce------2)
 - [Java4Shell: You Updated Java. Did You Fix the Running Application?](https://krishnendubhowmick.medium.com/java4shell-you-updated-java-did-you-fix-the-running-application-091e0081fc0e?source=rss-1dad22fc18ce------2)
 - [PHP2Shell: How to Verify That Your Running PHP Application Is Patched](https://krishnendubhowmick.medium.com/php2shell-how-to-verify-that-your-running-php-application-is-patched-473538361de9?source=rss-1dad22fc18ce------2)
-- [After the Binance Hack: Testing What a DevOps Identity Can Actually Do](https://krishnendubhowmick.medium.com/after-the-binance-hack-testing-what-a-devops-identity-can-actually-do-3595d64bb246?source=rss-1dad22fc18ce------2)
 <!-- BLOG-POST-LIST:END -->
 
 [More on Medium ↗](https://krishnendubhowmick.medium.com/)
